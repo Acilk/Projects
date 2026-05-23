@@ -1,0 +1,15 @@
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\bin\Debug\net10.0\To-DoApp.exe
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\bin\Debug\net10.0\To-DoApp.deps.json
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\bin\Debug\net10.0\To-DoApp.runtimeconfig.json
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\bin\Debug\net10.0\To-DoApp.dll
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\bin\Debug\net10.0\To-DoApp.pdb
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\obj\Debug\net10.0\To-DoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\obj\Debug\net10.0\To-DoApp.AssemblyInfoInputs.cache
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\obj\Debug\net10.0\To-DoApp.AssemblyInfo.cs
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\obj\Debug\net10.0\To-DoApp.csproj.CoreCompileInputs.cache
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\obj\Debug\net10.0\To-DoApp.sourcelink.json
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\obj\Debug\net10.0\To-DoApp.dll
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\obj\Debug\net10.0\refint\To-DoApp.dll
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\obj\Debug\net10.0\To-DoApp.pdb
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\obj\Debug\net10.0\To-DoApp.genruntimeconfig.cache
+C:\Users\KubaK\Desktop\Repositories\Projects\To-DoApp\To-DoApp\obj\Debug\net10.0\ref\To-DoApp.dll
